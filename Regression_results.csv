@@ -1,0 +1,9 @@
+,Model,Coefficient,CI_Lower,CI_Upper
+0,"1. Naive OLS
+(Robust Std Err)",0.2313,0.11,0.353
+1,"2. Fixed Effects
+(Country & Time)",0.0588,0.0071,0.1105
+2,"3. FE + Controls
+(Electricity price, CarOwnership)",0.0153,-0.0261,0.0567
+3,"4. Lagged FE
+(Reverse Causality Check)",-0.0223,-0.0819,0.0372
